@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/9351c6ce-2901-40df-82b3-568e125edba8
+
 # Multi-agent architecture
 ![License](https://img.shields.io/badge/license-Apache--2.0-blue)
 ![ROS 2](https://img.shields.io/badge/ROS%202-Jazzy-22314e?logo=ros)
@@ -18,6 +22,11 @@ A four-agent system for autonomous pick-and-place tasks on a [Summit XL](https:/
 The system is a three-tier agentic stack: an orchestrator LLM decomposes a natural-language task into sub-agent calls; each sub-agent is a separate LLM with a narrow MCP tool set and its own system prompt; the MCP layer below talks to the robot.
 
 ## Short demo
+
+
+
+https://github.com/user-attachments/assets/699f6307-38a5-4cf5-a251-15a9c6d50316
+
 
 https://github.com/user-attachments/assets/883cf776-8e0a-4655-bed2-2917f652394b
 
